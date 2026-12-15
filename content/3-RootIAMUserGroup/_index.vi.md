@@ -22,7 +22,7 @@ Phiên bản tệ hơn nữa của lỗi này là dùng **root user** để làm
 
 | Identity | Là gì | IAM policy có giới hạn được không? | Dùng khi nào |
 |---|---|---|---|
-| Root user | Email dùng để tạo account | Không. Root có toàn quyền với mọi thứ trong account | Chỉ những tác vụ bắt buộc phải dùng root |
+| Root user | Email dùng để tạo account | Không. IAM policy không giới hạn được root. Chỉ SCP trong AWS Organizations mới giới hạn được root user của member account | Chỉ những tác vụ bắt buộc phải dùng root |
 | IAM user | Identity dài hạn, có password và/hoặc access key | Có | Người hoặc workload thật sự cần credential dài hạn. Nên ưu tiên IAM Identity Center hoặc role |
 | IAM group | Tập hợp các IAM user | Group giữ policy. Group không đăng nhập được | Gom quyền theo chức năng công việc |
 

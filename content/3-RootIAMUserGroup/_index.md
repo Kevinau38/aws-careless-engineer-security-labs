@@ -22,7 +22,7 @@ The even worse version of this mistake is using the **root user** for daily work
 
 | Identity | What it is | Can IAM policies limit it? | Use it for |
 |---|---|---|---|
-| Root user | The email that created the account | No. Root has full access to everything in the account | Only the tasks that require root |
+| Root user | The email that created the account | No. IAM policies cannot limit root. Only SCPs in AWS Organizations can restrict the root user of a member account | Only the tasks that require root |
 | IAM user | A long-term identity with a password and/or access keys | Yes | A person or workload that truly needs long-term credentials. Prefer IAM Identity Center or roles |
 | IAM group | A collection of IAM users | Groups hold policies. A group cannot sign in | Grouping permissions by job function |
 
