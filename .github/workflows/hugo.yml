@@ -18,7 +18,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HUGO_VERSION: 0.128.2
+      HUGO_VERSION: 0.172.3
     steps:
       - name: Install Hugo
         run: |
@@ -26,8 +26,6 @@ jobs:
           sudo dpkg -i ${{ runner.temp }}/hugo.deb
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Fetch theme
-        run: git clone --depth 1 https://github.com/matcornic/hugo-theme-learn.git themes/hugo-theme-learn
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5

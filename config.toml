@@ -1,0 +1,47 @@
+baseURL = "https://kevinau38.github.io/aws-careless-engineer-security-labs/"
+canonifyURLs = true
+# Change the default theme to be use when building the site with Hugo
+theme = "hugo-theme-learn"
+
+# For search functionality
+[outputs]
+home = [ "HTML", "RSS", "JSON"]
+
+[params]
+  # Change default color scheme with a variant one. Can be "red", "blue", "green".
+  themeVariant = "workshop"
+  # Git hub repo link
+  editURL = ""
+  description = ""
+  author = "Trần Đức Anh"
+  showVisitedLinks = true
+  disableBreadcrumb = false
+  disableNextPrev = false
+
+[Languages]
+[Languages.en]
+title = "CONFESSIONS OF A CARELESS CLOUD ENGINEER"
+weight = 1
+label = "English"
+
+[[Languages.en.menu.shortcuts]]
+name = "<i class='fab fa-github'></i> GitHub Repository"
+identifier = "GitHub"
+url = "https://github.com/Kevinau38/aws-careless-engineer-security-labs"
+weight = 20
+
+[Languages.vi]
+title = "LỜI THÚ TỘI CỦA KỸ SƯ CLOUD CẨU THẢ"
+weight = 2
+label = "Tiếng Việt"
+
+[[Languages.vi.menu.shortcuts]]
+name = "<i class='fab fa-github'></i> GitHub Repository"
+identifier = "GitHub"
+url = "https://github.com/Kevinau38/aws-careless-engineer-security-labs"
+weight = 20
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
