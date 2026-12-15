@@ -1,0 +1,4 @@
+<figure style="margin:1.2em 0">
+  <img src="{{ .Get "src" | relURL }}" alt="{{ .Get "alt" }}" loading="lazy" style="border:1px solid #ddd;border-radius:4px">
+  {{ with .Get "caption" }}<figcaption style="font-size:.9em;color:#666;text-align:center">{{ . }}</figcaption>{{ end }}
+</figure>

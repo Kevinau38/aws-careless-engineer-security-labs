@@ -1,0 +1,28 @@
+baseURL = "https://kevinau38.github.io/aws-careless-engineer-security-labs/"
+title = "Confessions of a Careless Cloud Engineer"
+theme = "hugo-theme-learn"
+defaultContentLanguage = "en"
+
+[params]
+  themeVariant = "blue"
+  disableInlineCopyToClipBoard = false
+  disableLanguageSwitchingButton = false
+  disableShortcutsTitle = true
+  disableBreadcrumb = false
+  description = "Hands-on AWS security labs: a careless engineer makes the mistake, then fixes it."
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[languages]
+  [languages.en]
+    title = "Confessions of a Careless Cloud Engineer"
+    weight = 1
+    languageName = "English"
+  [languages.vi]
+    title = "Lời thú tội của một kỹ sư cloud cẩu thả"
+    weight = 2
+    languageName = "Tiếng Việt"
+
+[markup.goldmark.renderer]
+  unsafe = true
