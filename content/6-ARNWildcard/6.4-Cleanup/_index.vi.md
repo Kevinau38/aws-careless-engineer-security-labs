@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Dọn dẹp tài nguyên"
 weight : 4
 chapter : false

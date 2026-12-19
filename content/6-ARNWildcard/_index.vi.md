@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Lab 4 – ARN và wildcard"
 weight : 6
 chapter : false

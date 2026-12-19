@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Wildcard cẩu thả"
 weight : 2
 chapter : false

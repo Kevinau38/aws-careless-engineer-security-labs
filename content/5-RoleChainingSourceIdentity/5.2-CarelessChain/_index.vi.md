@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Chạy chuỗi cẩu thả"
 weight : 2
 chapter : false

@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Lab 3 – Role chaining và Source Identity"
 weight : 5
 chapter : false

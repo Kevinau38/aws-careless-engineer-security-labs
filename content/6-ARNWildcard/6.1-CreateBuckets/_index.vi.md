@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Tạo hai bucket"
 weight : 1
 chapter : false

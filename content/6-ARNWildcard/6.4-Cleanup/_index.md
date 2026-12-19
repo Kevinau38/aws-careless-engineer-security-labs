@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Clean up resources"
 weight : 4
 chapter : false

@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Bắt buộc SourceIdentity"
 weight : 3
 chapter : false

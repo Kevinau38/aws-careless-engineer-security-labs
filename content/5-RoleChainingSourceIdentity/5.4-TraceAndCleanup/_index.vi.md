@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Truy vết và dọn dẹp"
 weight : 4
 chapter : false

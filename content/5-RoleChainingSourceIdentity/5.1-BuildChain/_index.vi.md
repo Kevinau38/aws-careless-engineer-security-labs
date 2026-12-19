@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Dựng chuỗi role"
 weight : 1
 chapter : false

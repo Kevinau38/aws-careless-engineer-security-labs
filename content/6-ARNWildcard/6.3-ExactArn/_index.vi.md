@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Sửa bằng ARN chính xác"
 weight : 3
 chapter : false

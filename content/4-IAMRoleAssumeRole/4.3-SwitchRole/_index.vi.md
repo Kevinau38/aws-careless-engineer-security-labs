@@ -1,4 +1,5 @@
 ---
+draft : true
 title : "Switch Role và kiểm tra"
 weight : 3
 chapter : false
