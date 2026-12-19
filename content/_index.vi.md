@@ -21,6 +21,9 @@ Các lỗi trong series chỉ là **đóng vai**. Chúng được làm có kiể
 1. [Giới thiệu](1-introduce/)
 2. [Chuẩn bị](2-prerequiste/)
 3. [Root, IAM User và Group](3-rootiamusergroup/)
+4. [IAM Role và AssumeRole](4-iamroleassumerole/)
+5. [Role chaining và Source Identity](5-rolechainingsourceidentity/)
+6. [ARN và wildcard](6-arnwildcard/)
 
 #### Ghi nguồn
 
