@@ -1,5 +1,5 @@
 ---
-title : "IAM Role và AssumeRole"
+title : "Lab 2 – IAM Role và AssumeRole"
 weight : 4
 chapter : false
 pre : " <b> 4.  </b> "

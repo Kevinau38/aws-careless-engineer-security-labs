@@ -1,5 +1,5 @@
 ---
-title : "Root, IAM Users and Groups"
+title : "Lab 1 – Root, IAM Users and Groups"
 weight : 3
 chapter : false
 pre : " <b> 3. </b> "

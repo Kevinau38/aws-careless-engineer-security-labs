@@ -1,5 +1,5 @@
 ---
-title : "Role chaining and Source Identity"
+title : "Lab 3 – Role chaining and Source Identity"
 weight : 5
 chapter : false
 pre : " <b> 5.  </b> "

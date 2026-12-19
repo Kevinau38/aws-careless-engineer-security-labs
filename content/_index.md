@@ -20,10 +20,10 @@ The mistakes in this series are **role-play**. They are done in a controlled way
 
 1. [Introduction](1-introduce/)
 2. [Preparation](2-prerequiste/)
-3. [Root, IAM Users and Groups](3-rootiamusergroup/)
-4. [IAM Roles and AssumeRole](4-iamroleassumerole/)
-5. [Role chaining and Source Identity](5-rolechainingsourceidentity/)
-6. [ARNs and wildcards](6-arnwildcard/)
+3. [Lab 1 – Root, IAM Users and Groups](3-rootiamusergroup/)
+4. [Lab 2 – IAM Roles and AssumeRole](4-iamroleassumerole/)
+5. [Lab 3 – Role chaining and Source Identity](5-rolechainingsourceidentity/)
+6. [Lab 4 – ARNs and wildcards](6-arnwildcard/)
 
 #### Credits
 

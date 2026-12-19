@@ -1,5 +1,5 @@
 ---
-title : "Root, IAM User và Group"
+title : "Lab 1 – Root, IAM User và Group"
 weight : 3
 chapter : false
 pre : " <b> 3. </b> "

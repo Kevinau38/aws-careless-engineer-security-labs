@@ -1,5 +1,5 @@
 ---
-title : "ARNs and wildcards"
+title : "Lab 4 – ARNs and wildcards"
 weight : 6
 chapter : false
 pre : " <b> 6.  </b> "

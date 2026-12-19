@@ -17,13 +17,13 @@ Each lab follows the same four steps:
 
 | Section | Lab | Topics |
 |---|---|---|
-| 3 | Root, IAM Users and Groups | Root account hygiene, IAM users, groups, AdministratorAccess, Policy Simulator |
-| 4 | IAM Roles and AssumeRole | Trust policy, STS, temporary credentials |
-| 5 | Role chaining and Source Identity | Chained sessions, CloudTrail tracing |
-| 6 | ARNs and wildcards | ARN structure, risks of `*` |
-| 7 | Reading policy JSON like a pentester (coming soon) | Privilege escalation paths |
-| 8 | Identity-based, resource-based policies and permissions boundaries (coming soon) | Policy evaluation, S3 |
-| 9 | EC2 IMDSv1 vs IMDSv2 and GuardDuty (coming soon) | Instance metadata, credential theft detection |
+| 3 | Lab 1 – Root, IAM Users and Groups | Root account hygiene, IAM users, groups, AdministratorAccess, Policy Simulator |
+| 4 | Lab 2 – IAM Roles and AssumeRole | Trust policy, STS, temporary credentials |
+| 5 | Lab 3 – Role chaining and Source Identity | Chained sessions, CloudTrail tracing |
+| 6 | Lab 4 – ARNs and wildcards | ARN structure, risks of `*` |
+| 7 | Lab 5 – Reading policy JSON like a pentester (coming soon) | Privilege escalation paths |
+| 8 | Lab 6 – Identity-based, resource-based policies and permissions boundaries (coming soon) | Policy evaluation, S3 |
+| 9 | Lab 7 – EC2 IMDSv1 vs IMDSv2 and GuardDuty (coming soon) | Instance metadata, credential theft detection |
 
 #### Safety rules for the "mistakes"
 
