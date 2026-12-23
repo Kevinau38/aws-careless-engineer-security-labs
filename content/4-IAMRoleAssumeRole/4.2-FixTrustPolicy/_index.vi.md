@@ -1,5 +1,4 @@
 ---
-draft : true
 title : "Sửa trust policy"
 weight : 2
 chapter : false

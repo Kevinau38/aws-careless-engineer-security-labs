@@ -1,5 +1,4 @@
 ---
-draft : true
 title : "Fix the trust policy"
 weight : 2
 chapter : false

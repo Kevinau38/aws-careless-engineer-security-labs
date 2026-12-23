@@ -21,7 +21,7 @@ Các lỗi trong series chỉ là **đóng vai**. Chúng được làm có kiể
 1. [Giới thiệu](1-introduce/)
 2. [Chuẩn bị](2-prerequiste/)
 3. [Lab 1 – Root, IAM User và Group](3-rootiamusergroup/)
-4. Lab 2 – IAM Role và AssumeRole (sắp ra mắt)
+4. [Lab 2 – IAM Role và AssumeRole](4-iamroleassumerole/)
 5. Lab 3 – Role chaining và Source Identity (sắp ra mắt)
 6. Lab 4 – ARN và wildcard (sắp ra mắt)
 

@@ -1,5 +1,4 @@
 ---
-draft : true
 title : "Tin cả account"
 weight : 1
 chapter : false

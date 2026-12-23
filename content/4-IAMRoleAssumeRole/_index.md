@@ -1,5 +1,4 @@
 ---
-draft : true
 title : "Lab 2 – IAM Roles and AssumeRole"
 weight : 4
 chapter : false

@@ -18,7 +18,7 @@ Each lab follows the same four steps:
 | Section | Lab | Topics |
 |---|---|---|
 | 3 | Lab 1 – Root, IAM Users and Groups | Root account hygiene, IAM users, groups, AdministratorAccess, Policy Simulator |
-| 4 | Lab 2 – IAM Roles and AssumeRole (coming soon) | Trust policy, STS, temporary credentials |
+| 4 | Lab 2 – IAM Roles and AssumeRole | Trust policy, STS, temporary credentials |
 | 5 | Lab 3 – Role chaining and Source Identity (coming soon) | Chained sessions, CloudTrail tracing |
 | 6 | Lab 4 – ARNs and wildcards (coming soon) | ARN structure, risks of `*` |
 | 7 | Lab 5 – Reading policy JSON like a pentester (coming soon) | Privilege escalation paths |

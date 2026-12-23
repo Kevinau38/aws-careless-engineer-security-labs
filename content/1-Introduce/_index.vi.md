@@ -18,7 +18,7 @@ Mỗi bài lab có cùng bốn bước:
 | Phần | Lab | Nội dung |
 |---|---|---|
 | 3 | Lab 1 – Root, IAM User và Group | Bảo vệ root account, IAM user, group, AdministratorAccess, Policy Simulator |
-| 4 | Lab 2 – IAM Role và AssumeRole (sắp ra mắt) | Trust policy, STS, temporary credentials |
+| 4 | Lab 2 – IAM Role và AssumeRole | Trust policy, STS, temporary credentials |
 | 5 | Lab 3 – Role chaining và Source Identity (sắp ra mắt) | Chained session, truy vết bằng CloudTrail |
 | 6 | Lab 4 – ARN và wildcard (sắp ra mắt) | Cấu trúc ARN, rủi ro của `*` |
 | 7 | Lab 5 – Đọc policy JSON như một pentester (sắp ra mắt) | Các đường leo thang đặc quyền |

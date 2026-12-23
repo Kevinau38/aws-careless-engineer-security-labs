@@ -1,5 +1,4 @@
 ---
-draft : true
 title : "Trust the whole account"
 weight : 1
 chapter : false
